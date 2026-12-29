@@ -16,7 +16,8 @@ def show_error(e):
 
 
 load_dotenv()
-st.title("DocChat")
+st.title("Quillo", anchor=False)
+st.caption("Chat with your PDF. Please don't upload private documents.")
 
 if "tokens" not in st.session_state:
     st.session_state.tokens = 0
